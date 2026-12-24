@@ -1,0 +1,4 @@
+interface:
+  display_name: "问童子毛绒产品专家"
+  short_description: "从问童子公开作品提炼中式毛绒选题、造型、打样评审与系列开发方法"
+  default_prompt: "用 $wentongzi-plush-framework 帮我开发一款送给刚入职朋友的原创毛绒包挂，选出最值得打样的方向。"
