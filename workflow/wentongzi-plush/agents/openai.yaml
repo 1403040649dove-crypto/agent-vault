@@ -1,0 +1,4 @@
+interface:
+  display_name: "问童子毛绒设计与开版"
+  short_description: "三方设计评审，开版师通过后制作 Blender 模型和等比例试缝纸样"
+  default_prompt: "用 $wentongzi-plush 从原创想法开始设计毛绒玩偶，组织设计和开版审查，核准后生成可试缝的纸样。"
